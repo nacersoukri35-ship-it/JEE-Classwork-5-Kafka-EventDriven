@@ -1,0 +1,20 @@
+﻿package net.soukri.consumerservice;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import java.util.Date;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class Order {
+    private Long id;
+    private String productName;
+    private Double price;
+    private Integer quantity;
+    private Date orderDate;
+    private String customerId;
+}
